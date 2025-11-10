@@ -1,0 +1,26 @@
+/*
+  现代化 CSS 重置
+  确保所有浏览器都从一个干净、统一的基线开始
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+body,
+html,
+#app {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #f0f2f5;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans',
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
